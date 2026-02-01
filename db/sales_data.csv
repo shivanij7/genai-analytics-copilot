@@ -1,0 +1,9 @@
+order_id,order_date,customer_id,product,category,revenue,region
+O001,2024-01-10,C001,Laptop,Electronics,1200,US-East
+O002,2024-01-15,C002,Headphones,Electronics,200,US-West
+O003,2024-02-02,C003,Office Chair,Furniture,350,US-East
+O004,2024-02-10,C001,Monitor,Electronics,450,US-East
+O005,2024-03-05,C004,Desk,Furniture,600,US-Central
+O006,2024-03-12,C005,Keyboard,Electronics,90,US-West
+O007,2024-04-01,C006,Bookshelf,Furniture,220,US-East
+O008,2024-04-15,C003,Mouse,Electronics,35,US-Central
